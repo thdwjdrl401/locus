@@ -1,4 +1,4 @@
-# 0006 — 패키지 베이스: com.thdwjdrl.locus
+# 0006 패키지 베이스: com.thdwjdrl.locus
 
 - 상태: 확정
 - 일자: 2026-06-19
