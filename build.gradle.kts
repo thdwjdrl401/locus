@@ -22,6 +22,10 @@ repositories {
 
 val archunitVersion = "1.3.0"
 
+// Spring Boot 3.4.1이 관리하는 Testcontainers 1.20.4는 Docker Engine 29(최소 API 1.44)에 접속하지 못한다.
+// Docker API 버전 협상이 고쳐진 1.21.4로 올린다.
+extra["testcontainers.version"] = "1.21.4"
+
 dependencies {
     // --- M0: 수집·조회·검증·측정의 최소 묶음 ---
     implementation("org.springframework.boot:spring-boot-starter-web")
